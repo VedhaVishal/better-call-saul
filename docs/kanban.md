@@ -2,19 +2,18 @@
 
 Updated on every minor and major change. Last update: 2026-12-20.
 
-**Counts:** Backlog 14 · Next 1 · In progress 0 · Done 1
+**Counts:** Backlog 13 · Next 1 · In progress 1 · Done 1
 
 ## In progress
 
-_(none)_
+- **Brick 0b: Docs site.** Starlight site in `docs/site/` built and checked locally (11 pages). Remaining: push to the public GitHub repo, import into Vercel.
 
 ## Next
 
-- **Brick 0b: Docs site.** Scaffold Astro Starlight in `docs/site/`, render `docs/`, deploy to Vercel.
+- **Brick 1: Naive RAG on ~10K docs.** Decisions due: dataset source and subset, parser, chunking, embedding model, vector DB, answer model.
 
 ## Backlog
 
-- **Brick 1: Naive RAG on ~10K docs.** Decisions due: dataset source and subset, parser, chunking, embedding model, vector DB, answer model.
 - **Brick 2: Eval harness + baseline.** Golden question set; recall@k, MRR, faithfulness, citation accuracy.
 - **Brick 3: Retrieval quality.** Hybrid search, reranking, HyDE, ColBERT experiment.
 - **Brick 4: Scale to 100K → 1M.** Index types, embedding quantization, async ingestion.

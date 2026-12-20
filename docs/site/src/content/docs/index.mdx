@@ -1,0 +1,38 @@
+---
+title: Better Call Saul — build log
+description: How a multi-tenant RAG system over Indian legal documents is built, one justified brick at a time.
+template: splash
+hero:
+  tagline: A multi-tenant RAG system over Indian legal documents that answers with citations, built one justified brick at a time.
+  actions:
+    - text: Read the roadmap
+      link: /roadmap/
+      icon: right-arrow
+    - text: See current progress
+      link: /kanban/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid>
+	<Card title="The system" icon="document">
+		Indian Supreme Court and High Court judgments plus central statutes, scaling from 10K to 1M+
+		documents. Answers cite their sources, and the system says when the sources don't cover a
+		question. Not legal advice.
+	</Card>
+	<Card title="The targets" icon="rocket">
+		Retrieval and reranking p95 under 500 ms at 1M documents. Time to first token p95 under
+		1.5 s. Around 100 concurrent queries across 1000 isolated tenants.
+	</Card>
+	<Card title="The method" icon="approve-check">
+		An evaluation set comes first. Every technique is kept or dropped on before/after numbers,
+		and every choice is written down as a decision record with the options considered.
+	</Card>
+	<Card title="The hardware" icon="laptop">
+		One laptop: RTX 3060 with 6 GB VRAM and 16 GB RAM. Local quantized models serve answers;
+		bigger models are a routed tier, not the default.
+	</Card>
+</CardGrid>
+
+"Better Call Saul" is a project codename only; this project has no connection to the TV series.

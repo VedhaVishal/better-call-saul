@@ -29,6 +29,19 @@ Lowest effort for a professional docs site, and it keeps writing in plain markdo
 
 - The site build must pull in `docs/adr`, `docs/roadmap.md`, `docs/kanban.md` and `docs/progress.md` without duplicating them by hand.
 
+## Brick 0b update (2026-12-20): how the site gets the docs
+
+Starlight needs a `title` in each page's frontmatter; the source files use a `# Heading` instead.
+
+| Option | Pros | Cons |
+|---|---|---|
+| **Build-time sync script** | Source files stay plain markdown that reads well on GitHub; one source of truth | A small script to maintain |
+| Frontmatter in the source files | No script | GitHub shows the frontmatter as a table at the top of every file |
+
+**Decision:** `docs/site/scripts/sync-docs.mjs` runs before every `dev` and `build`. It copies the docs into `src/content/docs/`, turns the first heading into the title, and orders ADRs by number. The copies are gitignored, so they can't drift from the source.
+
+**Hosting:** the code is on a public GitHub repo; Vercel builds `docs/site` on every push to `main`.
+
 ## Metrics
 
 Not tracked.

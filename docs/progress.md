@@ -2,6 +2,16 @@
 
 Newest first. One entry per change, minor or major: what changed, why, and what's next.
 
+## 2026-12-20 — Brick 0b: Docs site (in progress)
+
+**Done**
+- Scaffolded Astro Starlight in `docs/site/` (Astro 7, Starlight 0.43); removed the template pages.
+- `scripts/sync-docs.mjs` copies `docs/` into the site before each build and turns each `# Heading` into the page title (decision added to ADR-005). Generated copies are gitignored.
+- Landing page, sidebar (Overview, Roadmap, Kanban, Progress log, Decision records), search.
+- Built and checked locally: 11 pages.
+
+**Next:** push to the public GitHub repo `VedhaVishal/better-call-saul`, then import it into Vercel with root directory `docs/site`.
+
 ## 2026-12-20 — Brick 0: Foundation
 
 **Done**

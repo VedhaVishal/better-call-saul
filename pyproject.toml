@@ -1,0 +1,7 @@
+[project]
+name = "better-call-saul"
+version = "0.1.0"
+description = "Multi-tenant RAG / agentic RAG over Indian legal documents, built brick by brick with a decision record per brick."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = []

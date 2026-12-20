@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Data and models stay out of git (corpus, indexes, weights)
+data/*
+!data/.gitkeep
+models/
+*.gguf
+*.safetensors
+*.bin
+*.parquet
+*.faiss
+
+# Secrets
+.env
+.env.*
+
+# Node / docs site
+node_modules/
+docs/site/dist/
+docs/site/.astro/
+.vercel/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
